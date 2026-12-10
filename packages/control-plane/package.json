@@ -23,7 +23,7 @@
     "@open-inspect/shared": "file:../shared",
     "better-auth": "1.6.25",
     "hono": "^4.13.5",
-    "ws": "^8.21.3",
+    "ws": "^8.23.0",
     "yaml": "^2.9.0",
     "zod": "^4.4.3"
   },
